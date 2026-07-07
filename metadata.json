@@ -1,0 +1,6 @@
+{
+  "name": "SEO Project Portal",
+  "description": "A professional client portal for managing SEO, AEO, website management, and consulting projects with task tracking, time logging, deliverables, and a public progress link.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
